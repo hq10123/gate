@@ -89,11 +89,7 @@ DEFAULT_EDGE_HOSTS = [
     "www.csgo.com:443",
     "ip.sb:443",
     "www.cloudflare-cn.com:443",
-    "www.speedtest.net:443",
-    "uspto.gov:443",
-    "www.hypixel.net:443",
-    "www.sage.com:443",
-    # 8443 优选域名（与 443 交替分配，降低单端口拥堵与封锁风险）
+ # 8443 优选域名（与 443 交替分配，降低单端口拥堵与封锁风险）
     "saas.sin.fan:8443",
     "cf.090227.xyz:8443",
     "cloudflare.182682.xyz:8443",
